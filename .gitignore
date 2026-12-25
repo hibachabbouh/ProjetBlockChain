@@ -1,0 +1,26 @@
+# Local Ethereum keys and credentials
+**/keystore/
+**/secrets/
+**/.env
+**/.env.*
+!**/.env.example
+**/*password*.txt
+**/*.key
+**/*.pem
+**/*.p12
+**/nodekey
+
+# Local blockchain data and logs
+**/data/
+**/geth/
+**/chaindata/
+**/LOCK
+**/*.log
+
+# Dependencies and generated build output
+node_modules/
+artifacts/
+cache/
+coverage/
+
+*.pdf
