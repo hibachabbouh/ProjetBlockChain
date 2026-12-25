@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="fr">
+<head><meta charset="utf-8"><title>Délivrance de diplômes</title>
+<style>body{font:15px system-ui;max-width:760px;margin:24px auto;padding:0 16px}fieldset{margin:12px 0}pre{background:#f2f2f2;padding:12px;white-space:pre-wrap;word-break:break-all}</style></head>
+<body>
+<h1>Délivrance de diplômes</h1>
+<fieldset><legend>Fichiers PDF</legend><input type="file" id="pdfs" accept="application/pdf" multiple></fieldset>
+<button id="issue">Émettre individuellement</button>
+<button id="batch">Émettre en lot (Merkle)</button>
+<fieldset><legend>Révocation (un seul PDF sélectionné)</legend>
+<input id="reason" placeholder="Motif">
+<label>Preuve JSON (si lot) <input type="file" id="proofFile" accept="application/json"></label>
+<button id="revoke">Révoquer</button></fieldset>
+<pre id="log"></pre>
+<script type="module" src="/main.js"></script>
+</body></html>
