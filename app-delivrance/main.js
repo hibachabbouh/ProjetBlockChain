@@ -3,7 +3,7 @@ import { StandardMerkleTree } from "@openzeppelin/merkle-tree";
 
 const $ = (id) => document.getElementById(id);
 const log = (m) => ($("log").textContent += m + "\n");
-const RPC = "http://127.0.0.1:8545"; // nœud Université
+const RPC = `${window.location.origin}/rpc`;
 
 async function contract() {
   const config = await (await fetch("/config.json")).json();
