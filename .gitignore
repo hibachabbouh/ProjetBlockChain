@@ -22,5 +22,6 @@ node_modules/
 artifacts/
 cache/
 coverage/
+**/dist/
 
 *.pdf

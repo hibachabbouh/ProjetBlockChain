@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Vérification locale de diplômes sur une blockchain privée."
+    />
+    <title>Vérification de diplôme</title>
+  </head>
+  <body>
+    <main class="card">
+      <p class="eyebrow">Registre privé de diplômes</p>
+      <h1>Vérifier un diplôme</h1>
+      <p class="intro">
+        Le PDF est lu localement dans votre navigateur. Seule son empreinte
+        SHA-256 est comparée au registre.
+      </p>
+
+      <form id="verify-form">
+        <label for="network">Réseau</label>
+        <select id="network" name="network">
+          <option value="pow">PoW</option>
+          <option value="poa">PoA (Clique)</option>
+        </select>
+
+        <label for="pdf">Fichier PDF du diplôme</label>
+        <input id="pdf" name="pdf" type="file" accept="application/pdf,.pdf" required />
+
+        <label for="proof">
+          Preuve Merkle <span class="optional">(facultative pour un diplôme individuel)</span>
+        </label>
+        <input id="proof" name="proof" type="file" accept="application/json,.json" />
+
+        <button id="verify" type="submit">Vérifier</button>
+      </form>
+
+      <section id="result" class="result" aria-live="polite" hidden>
+        <h2 id="result-label"></h2>
+        <p id="result-detail"></p>
+        <p id="result-hash" class="hash"></p>
+      </section>
+      <p class="privacy">
+        Cette page ne demande aucun portefeuille et n’envoie aucune transaction.
+      </p>
+    </main>
+    <script type="module" src="/main.js"></script>
+  </body>
+</html>
